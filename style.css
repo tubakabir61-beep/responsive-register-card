@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eaeaea;
+}
+
+.center-box {
+    width: auto;
+    padding: 20px;
+   flex-wrap: wrap;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+.announce{
+     display: flex;
+     align-items: center;
+     gap: 20px;
+}
+.icon {
+  width: 18px;
+  height: 18px;
+  background-color: #0c4bd3;
+  border-radius: 50%;
+  box-shadow: 0 0 14px rgba(2, 26, 43, 0.6);
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3d78f6;
+    font-weight: 600;
+    font-size: 27px;
+}
+.pargraph{
+    font-size: 17px;
+    padding: 0px 50px;
+    color: grey;
+    padding-left: 10px;
+    flex-wrap:wrap ;
+}
+.foam-container{
+    width: auto;
+    padding: 20x;
+    border-radius: 100px;
+}
+.row{
+    display: flex;
+    gap: 10px;
+    width: auto;
+}
+
+.foam-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+
+input {
+    height: 25px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: blue;
+  outline: none;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: rgb(55, 55, 223);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: darkblue;
+}
+.link{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+p{
+   font-size: 16px;
+   color: grey;
+   font-family: Arial, Helvetica, sans-serif;
+
+}
+.link a{
+    color: #3d78f6;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+@media screen and (max-width: 600px) {
+    /* Main container ko screen ke hisab se set kiya */
+    .center-box {
+        width: 90%;
+        max-width: 350px; /* Is se zyada bara nahi hoga */
+        padding: 20px;
+        margin: auto;
+    }
+
+    /* Firstname aur Lastname ko vertical karne ke liye */
+    .row {
+        flex-direction: column;
+        gap: 0; 
+    }
+
+    /* Inputs ki height wahi rakhi jo aapne pehle set ki thi */
+    input {
+        width: 100% !important; /* Full width */
+        height: 50px !important; /* Aapki original height */
+        padding: 10px !important;
+        margin-bottom: 15px; /* Spacing barhane ke liye */
+        box-sizing: border-box; /* Zaroori: Is se height/width fix rehti hai */
+    }
+
+    /* Paragraph ki faltu padding khatam ki */
+    .pargraph {
+        padding: 0;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    /* Submit button ko set kiya */
+    .btn {
+        margin-top: 10px;
+    }
+}
